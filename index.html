@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZenithMind - Your Mental Wellness Companion</title>
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <div class="chat-container">
+        <header class="chat-header">
+            <h1>ZenithMind</h1>
+            <p>Your Confidential Mental Wellness Companion</p>
+        </header>
+
+        <main class="chat-window" id="chat-log">
+            <!-- Messages will be dynamically added here by app.js -->
+        </main>
+
+        <footer class="chat-input-area">
+            <form id="message-form" class="message-form">
+                <input type="text" id="user-input" placeholder="Type your message here..." autocomplete="off" autofocus>
+                <button type="submit" id="send-button">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </form>
+        </footer>
+    </div>
+
+    <!-- The 'defer' attribute ensures the script runs after the HTML is fully parsed -->
+    <script src="app.js" defer></script> 
+
+</body>
+</html>
